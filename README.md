@@ -126,3 +126,13 @@ command = "/usr/local/bin/check-dns-multi -H 8.8.8.8 -H 1.1.1.1 -Q example.com. 
 ## ライセンス
 
 [LICENSE](LICENSE)
+
+## Verify release archives
+
+Verify the build provenance of a downloaded release archive with the GitHub CLI:
+
+```sh
+gh attestation verify check-dns-multi_linux_amd64.zip --repo monitoring-forge/check-dns-multi
+```
+
+Use the downloaded archive name for other platforms. Attestations are available for releases published after this workflow was introduced.
