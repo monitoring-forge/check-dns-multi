@@ -1,5 +1,16 @@
 # Changelog
 
+## [v0.0.13](https://github.com/monitoring-forge/check-dns-multi/compare/v0.0.12...v0.0.13) - 2026-12-29
+
+- ci: bump Songmu/tagpr from 1.21.3 to 1.21.4 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/check-dns-multi/pull/62
+- ci: bump Songmu/tagpr from 1.21.4 to 1.22.0 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/check-dns-multi/pull/65
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/check-dns-multi/pull/69
+- ci: bump Songmu/tagpr from 1.22.0 to 1.22.1 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/check-dns-multi/pull/70
+- ci: bump the dependencies group across 1 directory with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/check-dns-multi/pull/67
+- go: bump the dependencies group across 1 directory with 3 updates by @dependabot[bot] in https://github.com/monitoring-forge/check-dns-multi/pull/71
+- fix: support immutable releases by @kazeburo in https://github.com/monitoring-forge/check-dns-multi/pull/72
+- ci: attest release archives by @kazeburo in https://github.com/monitoring-forge/check-dns-multi/pull/73
+
 ## [v0.0.12](https://github.com/monitoring-forge/check-dns-multi/compare/v0.0.11...v0.0.12) - 2026-10-27
 
 - ci: bump Songmu/tagpr from 1.21.0 to 1.21.2 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/check-dns-multi/pull/54
