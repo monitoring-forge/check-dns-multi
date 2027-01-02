@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.0.14](https://github.com/monitoring-forge/check-dns-multi/compare/v0.0.13...v0.0.14) - 2027-01-02
+
+- go: bump golang.org/x/sys from 0.50.0 to 0.51.0 in the golang-x group by @dependabot[bot] in https://github.com/monitoring-forge/check-dns-multi/pull/74
+- go: bump golang.org/x/net from 0.63.0 to 0.65.0 in the dependencies group across 1 directory by @dependabot[bot] in https://github.com/monitoring-forge/check-dns-multi/pull/75
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/check-dns-multi/pull/77
+
 ## [v0.0.13](https://github.com/monitoring-forge/check-dns-multi/compare/v0.0.12...v0.0.13) - 2026-12-29
 
 - ci: bump Songmu/tagpr from 1.21.3 to 1.21.4 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/check-dns-multi/pull/62
